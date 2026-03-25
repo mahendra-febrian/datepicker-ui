@@ -1,0 +1,113 @@
+/* || RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* || GENERAL STYLES */
+/* BLOCKS */
+body {
+  align-items: center;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 33vh;
+  justify-content: center;
+}
+
+/* #region COPY THIS REGION */
+  /* || VARIABLES */
+  :root {
+    /* BORDERS */
+    --DU-BORDER: 1px solid black;
+
+    /* PADDINGS */
+    --DU-PADDING: .25rem;
+  }
+
+  /* || GENERAL STYLES */
+  /* BLOCKS */
+  .datepicker-ui {
+    display: inline-block;
+    margin: 1rem;
+    position: relative;
+  }
+
+  /* ELEMENTS */
+  .datepicker-ui__fieldset {
+    border: none;
+  }
+
+  .datepicker-ui__input {
+    align-items: center;
+    border: var(--DU-BORDER);
+    display: flex;
+    padding: var(--DU-PADDING);
+    width: 14.13rem;
+  }
+
+  .datepicker-ui__input-input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: var(--DU-PADDING);
+  }
+
+  .datepicker-ui__input-input::placeholder {
+    color: black;
+  }
+
+  .datepicker-ui__button {
+    background-color: none;
+    border: none;
+  }
+
+  .datepicker-ui__calendar {
+    position: absolute;
+    top: 3rem;
+    border: var(--DU-BORDER);
+  }
+
+  .datepicker-ui__calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .datepicker-ui__days {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .datepicker-ui__dates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* MODIFIERS */
+  .datepicker-ui__button--input {
+    border-left: var(--DU-BORDER);
+  }
+
+  .datepicker-ui__days--single {
+    align-items: center;
+    display: flex;
+    height: 2rem;
+    justify-content: center;
+    line-height: 2rem;
+    width: 2rem;
+  }
+
+  .datepicker-ui__dates--single {
+    align-items: center;
+    border: var(--DU-BORDER);
+    display: flex;
+    height: 2rem;
+    justify-content: center;
+    line-height: 2rem;
+    width: 2rem;
+  }
+
+/* #endregion COPY THIS REGION */
